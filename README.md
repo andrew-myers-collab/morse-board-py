@@ -1,5 +1,7 @@
 # morse-board-py
 
+[![ci](https://github.com/andrew-myers-collab/morse-board-py/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/morse-board-py/actions/workflows/ci.yml)
+
 A person who cannot speak and has reliable control of only one or two movements (two switches, two keys, or two large screen buttons) needs a fast, low-cost way to say words. This project is a Python port of `morse-board`. It decodes timed dot and dash presses into text with stated timing rules, expands short word-list codes into full phrases, and replays press logs with a text report. It uses only the Python standard library and has no network calls.
 
 ## Quick start
