@@ -1,0 +1,15 @@
+{
+  "ok": false,
+  "findings": [
+    {
+      "rule": "SET002",
+      "level": "error",
+      "message": "unitMs must be an integer from 100 to 2000."
+    },
+    {
+      "rule": "SET004",
+      "level": "error",
+      "message": "Key code in both lists: Digit1."
+    }
+  ]
+}

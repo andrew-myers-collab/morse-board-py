@@ -1,0 +1,40 @@
+{
+  "ok": false,
+  "findings": [
+    {
+      "rule": "SET001",
+      "level": "error",
+      "message": "schema must be 1."
+    },
+    {
+      "rule": "SET002",
+      "level": "error",
+      "message": "unitMs must be an integer from 100 to 2000."
+    },
+    {
+      "rule": "SET003",
+      "level": "error",
+      "message": "debounceMs must be an integer from 0 to 300."
+    },
+    {
+      "rule": "SET005",
+      "level": "error",
+      "message": "dotKeys and dashKeys must be lists of key codes."
+    },
+    {
+      "rule": "SET005",
+      "level": "error",
+      "message": "speechRate must be from 0.5 to 2.0."
+    },
+    {
+      "rule": "SET005",
+      "level": "error",
+      "message": "voice must be a string."
+    },
+    {
+      "rule": "SET005",
+      "level": "error",
+      "message": "autoSpeak must be true or false."
+    }
+  ]
+}

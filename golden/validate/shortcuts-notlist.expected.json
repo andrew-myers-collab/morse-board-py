@@ -1,0 +1,10 @@
+{
+  "ok": false,
+  "findings": [
+    {
+      "rule": "SHC005",
+      "level": "error",
+      "message": "Shortcuts must be {\"schema\":1,\"shortcuts\":[...]}."
+    }
+  ]
+}

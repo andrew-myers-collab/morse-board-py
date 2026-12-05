@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "shortcuts": [
+    {
+      "key": "ab",
+      "phrase": "x"
+    },
+    {
+      "key": "A",
+      "phrase": "one"
+    },
+    {
+      "key": "A",
+      "phrase": ""
+    },
+    {
+      "key": "WTR",
+      "phrase": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    null,
+    {
+      "key": "YES",
+      "phrase": "y"
+    },
+    {
+      "key": "YES",
+      "phrase": "z"
+    }
+  ]
+}

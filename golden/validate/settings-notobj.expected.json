@@ -1,0 +1,10 @@
+{
+  "ok": false,
+  "findings": [
+    {
+      "rule": "SET001",
+      "level": "error",
+      "message": "Settings must be a JSON object with schema 1."
+    }
+  ]
+}

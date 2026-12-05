@@ -1,0 +1,78 @@
+{
+  "text": "HELLO WORLD",
+  "events": [
+    {
+      "type": "letter",
+      "t": 1900,
+      "char": "H",
+      "code": "...."
+    },
+    {
+      "type": "letter",
+      "t": 3200,
+      "char": "E",
+      "code": "."
+    },
+    {
+      "type": "letter",
+      "t": 5100,
+      "char": "L",
+      "code": ".-.."
+    },
+    {
+      "type": "letter",
+      "t": 7000,
+      "char": "L",
+      "code": ".-.."
+    },
+    {
+      "type": "letter",
+      "t": 10300,
+      "char": "O",
+      "code": "---"
+    },
+    {
+      "type": "word",
+      "t": 10300
+    },
+    {
+      "type": "letter",
+      "t": 12000,
+      "char": "W",
+      "code": ".--"
+    },
+    {
+      "type": "letter",
+      "t": 13700,
+      "char": "O",
+      "code": "---"
+    },
+    {
+      "type": "letter",
+      "t": 15400,
+      "char": "R",
+      "code": ".-."
+    },
+    {
+      "type": "letter",
+      "t": 17300,
+      "char": "L",
+      "code": ".-.."
+    },
+    {
+      "type": "letter",
+      "t": 19000,
+      "char": "D",
+      "code": "-.."
+    },
+    {
+      "type": "speak",
+      "t": 20900,
+      "text": "hello world"
+    }
+  ],
+  "spoken": [
+    "hello world"
+  ],
+  "error": null
+}

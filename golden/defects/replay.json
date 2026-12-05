@@ -1,0 +1,37 @@
+{
+  "text": "E",
+  "events": [
+    {
+      "type": "bounce",
+      "rule": "MRS001",
+      "t": 30,
+      "key": "dot",
+      "dtMs": 30
+    },
+    {
+      "type": "letter",
+      "t": 3000,
+      "char": "E",
+      "code": "."
+    },
+    {
+      "type": "word",
+      "t": 3000
+    },
+    {
+      "type": "error",
+      "rule": "MRS002",
+      "t": 4600,
+      "message": "Ninth element in one letter; letter dropped."
+    },
+    {
+      "type": "error",
+      "rule": "MRS010",
+      "t": 8200,
+      "code": "..-.-.",
+      "message": "Unknown code ..-.-.."
+    }
+  ],
+  "spoken": [],
+  "error": null
+}

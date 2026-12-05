@@ -1,0 +1,16 @@
+{
+  "text": "",
+  "events": [
+    {
+      "type": "error",
+      "rule": "LOG001",
+      "t": 0,
+      "message": "Press log must be {\"schema\":1,\"presses\":[...]}."
+    }
+  ],
+  "spoken": [],
+  "error": {
+    "rule": "LOG001",
+    "message": "Press log must be {\"schema\":1,\"presses\":[...]}."
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "input": "SOS",
+    "output": {
+      "code": "... --- ...",
+      "unknown": []
+    }
+  },
+  {
+    "input": "a  b",
+    "output": {
+      "code": ".- / -...",
+      "unknown": []
+    }
+  },
+  {
+    "input": "A~B~$",
+    "output": {
+      "code": ".- # -... # #",
+      "unknown": [
+        "~",
+        "$"
+      ]
+    }
+  },
+  {
+    "input": "hello world",
+    "output": {
+      "code": ".... . .-.. .-.. --- / .-- --- .-. .-.. -..",
+      "unknown": []
+    }
+  },
+  {
+    "input": "",
+    "output": {
+      "code": "",
+      "unknown": []
+    }
+  },
+  {
+    "input": "Q?",
+    "output": {
+      "code": "--.- ..--..",
+      "unknown": []
+    }
+  },
+  {
+    "input": "x\ty",
+    "output": {
+      "code": "-..- / -.--",
+      "unknown": []
+    }
+  }
+]

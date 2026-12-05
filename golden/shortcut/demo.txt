@@ -1,0 +1,2 @@
+morse-board replay  unit 400 ms  letter gap 1200 ms  word gap 2800 ms
+shortcut.json  text "I would like some water, please."  expand WTR             errors 0

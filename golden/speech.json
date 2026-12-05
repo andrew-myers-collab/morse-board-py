@@ -1,0 +1,22 @@
+[
+  {
+    "input": "hello\nworld",
+    "output": "hello. world"
+  },
+  {
+    "input": "Hi.\n  there",
+    "output": "hi. there"
+  },
+  {
+    "input": "i am i, ok?\n\nyes",
+    "output": "I am I, ok? yes"
+  },
+  {
+    "input": "  a   b \n",
+    "output": "a b."
+  },
+  {
+    "input": "I\n",
+    "output": "I."
+  }
+]

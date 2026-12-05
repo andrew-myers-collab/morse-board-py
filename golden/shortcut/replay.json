@@ -1,0 +1,42 @@
+{
+  "text": "I would like some water, please.",
+  "events": [
+    {
+      "type": "letter",
+      "t": 1700,
+      "char": "W",
+      "code": ".--"
+    },
+    {
+      "type": "letter",
+      "t": 3000,
+      "char": "T",
+      "code": "-"
+    },
+    {
+      "type": "letter",
+      "t": 6300,
+      "char": "R",
+      "code": ".-."
+    },
+    {
+      "type": "word",
+      "t": 6300
+    },
+    {
+      "type": "expand",
+      "t": 6300,
+      "key": "WTR",
+      "phrase": "I would like some water, please."
+    },
+    {
+      "type": "speak",
+      "t": 8200,
+      "text": "I would like some water, please."
+    }
+  ],
+  "spoken": [
+    "I would like some water, please."
+  ],
+  "error": null
+}

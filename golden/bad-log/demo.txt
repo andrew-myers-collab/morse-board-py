@@ -1,0 +1,2 @@
+morse-board replay  unit 400 ms  letter gap 1200 ms  word gap 2800 ms
+bad-log.json   LOG001 at 0 ms   errors 1

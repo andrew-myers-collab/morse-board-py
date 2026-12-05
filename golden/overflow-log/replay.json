@@ -1,0 +1,14 @@
+{
+  "text": "",
+  "events": [
+    {
+      "type": "bounce",
+      "rule": "MRS001",
+      "t": 10,
+      "key": "dot",
+      "dtMs": 10
+    }
+  ],
+  "spoken": [],
+  "error": null
+}

@@ -1,0 +1,16 @@
+{
+  "text": "",
+  "events": [
+    {
+      "type": "error",
+      "rule": "MRS020",
+      "t": 100,
+      "message": "Entry 1: key must be dot, dash, or tick."
+    }
+  ],
+  "spoken": [],
+  "error": {
+    "rule": "MRS020",
+    "message": "Entry 1: key must be dot, dash, or tick."
+  }
+}

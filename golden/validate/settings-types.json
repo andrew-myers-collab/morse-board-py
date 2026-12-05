@@ -1,0 +1,11 @@
+{
+  "schema": 2,
+  "unitMs": 400.5,
+  "debounceMs": 301,
+  "dotKeys": [
+    ""
+  ],
+  "speechRate": 3,
+  "voice": 5,
+  "autoSpeak": "yes"
+}

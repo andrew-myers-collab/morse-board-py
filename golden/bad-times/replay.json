@@ -1,0 +1,16 @@
+{
+  "text": "",
+  "events": [
+    {
+      "type": "error",
+      "rule": "MRS020",
+      "t": 300,
+      "message": "Entry 2: time decreases or is not a number."
+    }
+  ],
+  "spoken": [],
+  "error": {
+    "rule": "MRS020",
+    "message": "Entry 2: time decreases or is not a number."
+  }
+}

@@ -1,0 +1,2 @@
+morse-board replay  unit 400 ms  letter gap 1200 ms  word gap 2800 ms
+defects.json   MRS001 bounce at 30 ms; MRS002 at 4600 ms; MRS010 "..-.-." at 8200 ms   errors 2

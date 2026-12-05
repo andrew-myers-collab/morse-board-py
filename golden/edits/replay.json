@@ -1,0 +1,75 @@
+{
+  "text": "HELP ",
+  "events": [
+    {
+      "type": "letter",
+      "t": 1900,
+      "char": "H",
+      "code": "...."
+    },
+    {
+      "type": "letter",
+      "t": 3200,
+      "char": "E",
+      "code": "."
+    },
+    {
+      "type": "letter",
+      "t": 5100,
+      "char": "L",
+      "code": ".-.."
+    },
+    {
+      "type": "letter",
+      "t": 7000,
+      "char": "P",
+      "code": ".--."
+    },
+    {
+      "type": "delete",
+      "t": 9700,
+      "removed": "P"
+    },
+    {
+      "type": "letter",
+      "t": 13200,
+      "char": "P",
+      "code": ".--."
+    },
+    {
+      "type": "word",
+      "t": 13200
+    },
+    {
+      "type": "letter",
+      "t": 14500,
+      "char": "T",
+      "code": "-"
+    },
+    {
+      "type": "letter",
+      "t": 15800,
+      "char": "E",
+      "code": "."
+    },
+    {
+      "type": "letter",
+      "t": 17500,
+      "char": "S",
+      "code": "..."
+    },
+    {
+      "type": "letter",
+      "t": 18800,
+      "char": "T",
+      "code": "-"
+    },
+    {
+      "type": "undo_word",
+      "t": 20700,
+      "removed": "TEST"
+    }
+  ],
+  "spoken": [],
+  "error": null
+}

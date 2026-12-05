@@ -1,0 +1,85 @@
+{
+  "text": "A ",
+  "events": [
+    {
+      "type": "letter",
+      "t": 1900,
+      "char": "H",
+      "code": "...."
+    },
+    {
+      "type": "letter",
+      "t": 3400,
+      "char": "I",
+      "code": ".."
+    },
+    {
+      "type": "letter",
+      "t": 5700,
+      "char": ".",
+      "code": ".-.-.-"
+    },
+    {
+      "type": "speak",
+      "t": 5700,
+      "text": "hi."
+    },
+    {
+      "type": "newline",
+      "t": 7600
+    },
+    {
+      "type": "letter",
+      "t": 9100,
+      "char": "I",
+      "code": ".."
+    },
+    {
+      "type": "speak",
+      "t": 11000,
+      "text": "hi. I"
+    },
+    {
+      "type": "letter",
+      "t": 12700,
+      "char": "O",
+      "code": "---"
+    },
+    {
+      "type": "letter",
+      "t": 14400,
+      "char": "K",
+      "code": "-.-"
+    },
+    {
+      "type": "clear",
+      "t": 16300
+    },
+    {
+      "type": "letter",
+      "t": 19400,
+      "char": "A",
+      "code": ".-"
+    },
+    {
+      "type": "word",
+      "t": 19400
+    },
+    {
+      "type": "letter",
+      "t": 21300,
+      "char": "B",
+      "code": "-..."
+    },
+    {
+      "type": "undo_word",
+      "t": 23200,
+      "removed": "B"
+    }
+  ],
+  "spoken": [
+    "hi.",
+    "hi. I"
+  ],
+  "error": null
+}

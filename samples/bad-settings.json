@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "unitMs": 50,
+  "debounceMs": 60,
+  "dotKeys": [
+    "Digit1",
+    "KeyA"
+  ],
+  "dashKeys": [
+    "Digit1",
+    "KeyB"
+  ],
+  "speechRate": 1,
+  "voice": "",
+  "autoSpeak": false
+}

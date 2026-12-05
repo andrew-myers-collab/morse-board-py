@@ -1,0 +1,50 @@
+{
+  "ok": false,
+  "findings": [
+    {
+      "rule": "SHC001",
+      "level": "error",
+      "message": "Shortcut 1: key must be 1 to 6 characters of A-Z and 0-9."
+    },
+    {
+      "rule": "SHC004",
+      "level": "warning",
+      "message": "Shortcut 2: one-character key A replaces every single-letter word."
+    },
+    {
+      "rule": "SHC002",
+      "level": "error",
+      "message": "Shortcut 3: duplicate key A."
+    },
+    {
+      "rule": "SHC004",
+      "level": "warning",
+      "message": "Shortcut 3: one-character key A replaces every single-letter word."
+    },
+    {
+      "rule": "SHC003",
+      "level": "error",
+      "message": "Shortcut 3: phrase must be 1 to 200 characters."
+    },
+    {
+      "rule": "SHC003",
+      "level": "error",
+      "message": "Shortcut 4: phrase must be 1 to 200 characters."
+    },
+    {
+      "rule": "SHC001",
+      "level": "error",
+      "message": "Shortcut 5: key must be 1 to 6 characters of A-Z and 0-9."
+    },
+    {
+      "rule": "SHC003",
+      "level": "error",
+      "message": "Shortcut 5: phrase must be 1 to 200 characters."
+    },
+    {
+      "rule": "SHC002",
+      "level": "error",
+      "message": "Shortcut 7: duplicate key YES."
+    }
+  ]
+}

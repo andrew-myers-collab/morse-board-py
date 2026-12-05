@@ -1,0 +1,45 @@
+{
+  "hello": {
+    "demoExit": 0,
+    "settings": false
+  },
+  "shortcut": {
+    "demoExit": 0,
+    "settings": false
+  },
+  "edits": {
+    "demoExit": 0,
+    "settings": false
+  },
+  "defects": {
+    "demoExit": 1,
+    "settings": false
+  },
+  "bad-times": {
+    "demoExit": 2,
+    "settings": false
+  },
+  "commands": {
+    "demoExit": 0,
+    "settings": true
+  },
+  "overflow-log": {
+    "demoExit": 0,
+    "settings": false
+  },
+  "bad-log": {
+    "demoExit": 2,
+    "settings": false
+  },
+  "bad-kind": {
+    "demoExit": 2,
+    "settings": false
+  },
+  "_default": {
+    "demoExit": 0
+  },
+  "_missing": {
+    "demoExit": 2,
+    "stderrHas": "cannot read"
+  }
+}
